@@ -1,0 +1,572 @@
+available_text_models: ["gpt-6-luna", "gpt-6.3-astra", "gpt-6.2-astra", "gpt-6-astra", "gpt-6.2-sol", "gpt-6.1-sol", "gpt-6-sol", "gpt-6.1-terra", "gpt-5.6-sol", "gpt-5.6-terra", "gpt-5.6-luna", "gpt-5.5", "gpt-5.4", "gpt-5.4-mini", "gpt-5.2", "anthropic/claude-fable-5.2", "anthropic/claude-fable-5.1", "anthropic/claude-fable-5", "anthropic/claude-opus-5.6", "anthropic/claude-opus-5.5", "anthropic/claude-opus-5", "anthropic/claude-opus-4.8", "anthropic/claude-opus-4.7", "anthropic/claude-opus-4.6", "anthropic/claude-opus-4.5", "anthropic/claude-sonnet-5.6", "anthropic/claude-sonnet-5.5", "anthropic/claude-sonnet-5", "anthropic/claude-sonnet-4.6", "anthropic/claude-sonnet-4.5", "anthropic/claude-haiku-5.5", "anthropic/claude-haiku-4.5"]
+
+# old saved model -> replacement. Old entries stay in "info" so /balance keeps their history
+model_migrations:
+  gpt-4o-mini: gpt-6-luna
+  gpt-4o: gpt-6-luna
+  openai/gpt-5.5: gpt-5.5
+  openai/gpt-6.2-sol: gpt-6.2-sol
+  anthropic/claude-sonnet-latest: anthropic/claude-sonnet-5.6
+  anthropic/claude-haiku-latest: anthropic/claude-haiku-5.5
+
+info:
+  gpt-6-luna:
+    type: chat_completion
+    vision: true
+    name: GPT-6 Luna
+    description: GPT-6 Luna by OpenAI. $0.1 input / $0.5 output per 1M tokens.
+
+    price_per_1000_input_tokens: 0.0001
+    price_per_1000_output_tokens: 0.0005
+
+    scores:
+      Smart: 4
+      Fast: 5
+      Cheap: 5
+
+  gpt-6.3-astra:
+    type: chat_completion
+    vision: true
+    name: GPT-6.3 Astra
+    description: GPT-6.3 Astra by OpenAI. $8 input / $40 output per 1M tokens.
+
+    price_per_1000_input_tokens: 0.008
+    price_per_1000_output_tokens: 0.04
+
+    scores:
+      Smart: 5
+      Fast: 2
+      Cheap: 1
+
+  gpt-6.2-astra:
+    type: chat_completion
+    vision: true
+    name: GPT-6.2 Astra
+    description: GPT-6.2 Astra by OpenAI. $8 input / $40 output per 1M tokens.
+
+    price_per_1000_input_tokens: 0.008
+    price_per_1000_output_tokens: 0.04
+
+    scores:
+      Smart: 5
+      Fast: 2
+      Cheap: 1
+
+  gpt-6-astra:
+    type: chat_completion
+    vision: true
+    name: GPT-6 Astra
+    description: GPT-6 Astra by OpenAI. $10 input / $50 output per 1M tokens.
+
+    price_per_1000_input_tokens: 0.01
+    price_per_1000_output_tokens: 0.05
+
+    scores:
+      Smart: 5
+      Fast: 2
+      Cheap: 1
+
+  gpt-6.2-sol:
+    type: chat_completion
+    vision: true
+    name: GPT-6.2 Sol
+    description: GPT-6.2 Sol by OpenAI. $2 input / $10 output per 1M tokens.
+
+    price_per_1000_input_tokens: 0.002
+    price_per_1000_output_tokens: 0.01
+
+    scores:
+      Smart: 5
+      Fast: 4
+      Cheap: 3
+
+  gpt-6.1-sol:
+    type: chat_completion
+    vision: true
+    name: GPT-6.1 Sol
+    description: GPT-6.1 Sol by OpenAI. $2 input / $10 output per 1M tokens.
+
+    price_per_1000_input_tokens: 0.002
+    price_per_1000_output_tokens: 0.01
+
+    scores:
+      Smart: 5
+      Fast: 3
+      Cheap: 3
+
+  gpt-6-sol:
+    type: chat_completion
+    vision: true
+    name: GPT-6 Sol
+    description: GPT-6 Sol by OpenAI. $2 input / $10 output per 1M tokens.
+
+    price_per_1000_input_tokens: 0.002
+    price_per_1000_output_tokens: 0.01
+
+    scores:
+      Smart: 5
+      Fast: 3
+      Cheap: 3
+
+  gpt-6.1-terra:
+    type: chat_completion
+    vision: true
+    name: GPT-6.1 Terra
+    description: GPT-6.1 Terra by OpenAI. $1 input / $5 output per 1M tokens.
+
+    price_per_1000_input_tokens: 0.001
+    price_per_1000_output_tokens: 0.005
+
+    scores:
+      Smart: 4
+      Fast: 4
+      Cheap: 4
+
+  gpt-5.6-sol:
+    type: chat_completion
+    vision: true
+    name: GPT-5.6 Sol
+    description: GPT-5.6 Sol by OpenAI. $5 input / $30 output per 1M tokens.
+
+    price_per_1000_input_tokens: 0.005
+    price_per_1000_output_tokens: 0.03
+
+    scores:
+      Smart: 5
+      Fast: 3
+      Cheap: 2
+
+  gpt-5.6-terra:
+    type: chat_completion
+    vision: true
+    name: GPT-5.6 Terra
+    description: GPT-5.6 Terra by OpenAI. $2 input / $12 output per 1M tokens.
+
+    price_per_1000_input_tokens: 0.002
+    price_per_1000_output_tokens: 0.012
+
+    scores:
+      Smart: 4
+      Fast: 4
+      Cheap: 3
+
+  gpt-5.6-luna:
+    type: chat_completion
+    vision: true
+    name: GPT-5.6 Luna
+    description: GPT-5.6 Luna by OpenAI. $0.2 input / $1.2 output per 1M tokens.
+
+    price_per_1000_input_tokens: 0.0002
+    price_per_1000_output_tokens: 0.0012
+
+    scores:
+      Smart: 3
+      Fast: 5
+      Cheap: 5
+
+  gpt-5.5:
+    type: chat_completion
+    vision: true
+    name: GPT-5.5
+    description: GPT-5.5 by OpenAI. $5 input / $30 output per 1M tokens.
+
+    price_per_1000_input_tokens: 0.005
+    price_per_1000_output_tokens: 0.03
+
+    scores:
+      Smart: 5
+      Fast: 3
+      Cheap: 2
+
+  gpt-5.4:
+    type: chat_completion
+    vision: true
+    name: GPT-5.4
+    description: GPT-5.4 by OpenAI. $2.5 input / $15 output per 1M tokens.
+
+    price_per_1000_input_tokens: 0.0025
+    price_per_1000_output_tokens: 0.015
+
+    scores:
+      Smart: 4
+      Fast: 3
+      Cheap: 3
+
+  gpt-5.4-mini:
+    type: chat_completion
+    vision: true
+    name: GPT-5.4 mini
+    description: GPT-5.4 mini by OpenAI. $0.75 input / $4.5 output per 1M tokens.
+
+    price_per_1000_input_tokens: 0.00075
+    price_per_1000_output_tokens: 0.0045
+
+    scores:
+      Smart: 3
+      Fast: 5
+      Cheap: 4
+
+  gpt-5.2:
+    type: chat_completion
+    vision: true
+    name: GPT-5.2
+    description: GPT-5.2 by OpenAI. $1.75 input / $14 output per 1M tokens.
+
+    price_per_1000_input_tokens: 0.00175
+    price_per_1000_output_tokens: 0.014
+
+    scores:
+      Smart: 4
+      Fast: 3
+      Cheap: 3
+
+  anthropic/claude-fable-5.2:
+    type: chat_completion
+    provider: openrouter
+    vision: true
+    name: Claude Fable 5.2
+    description: Claude Fable 5.2 by Anthropic. $8 input / $40 output per 1M tokens. Routed via <b>OpenRouter</b> (requires openrouter_api_key).
+
+    price_per_1000_input_tokens: 0.008
+    price_per_1000_output_tokens: 0.04
+
+    scores:
+      Smart: 5
+      Fast: 2
+      Cheap: 1
+
+  anthropic/claude-fable-5.1:
+    type: chat_completion
+    provider: openrouter
+    vision: true
+    name: Claude Fable 5.1
+    description: Claude Fable 5.1 by Anthropic. $10 input / $50 output per 1M tokens. Routed via <b>OpenRouter</b> (requires openrouter_api_key).
+
+    price_per_1000_input_tokens: 0.01
+    price_per_1000_output_tokens: 0.05
+
+    scores:
+      Smart: 5
+      Fast: 2
+      Cheap: 1
+
+  anthropic/claude-fable-5:
+    type: chat_completion
+    provider: openrouter
+    vision: true
+    name: Claude Fable 5
+    description: Claude Fable 5 by Anthropic. $10 input / $50 output per 1M tokens. Routed via <b>OpenRouter</b> (requires openrouter_api_key).
+
+    price_per_1000_input_tokens: 0.01
+    price_per_1000_output_tokens: 0.05
+
+    scores:
+      Smart: 5
+      Fast: 2
+      Cheap: 1
+
+  anthropic/claude-opus-5.6:
+    type: chat_completion
+    provider: openrouter
+    vision: true
+    name: Claude Opus 5.6
+    description: Claude Opus 5.6 by Anthropic. $4 input / $20 output per 1M tokens. Routed via <b>OpenRouter</b> (requires openrouter_api_key).
+
+    price_per_1000_input_tokens: 0.004
+    price_per_1000_output_tokens: 0.02
+
+    scores:
+      Smart: 5
+      Fast: 2
+      Cheap: 2
+
+  anthropic/claude-opus-5.5:
+    type: chat_completion
+    provider: openrouter
+    vision: true
+    name: Claude Opus 5.5
+    description: Claude Opus 5.5 by Anthropic. $4 input / $20 output per 1M tokens. Routed via <b>OpenRouter</b> (requires openrouter_api_key).
+
+    price_per_1000_input_tokens: 0.004
+    price_per_1000_output_tokens: 0.02
+
+    scores:
+      Smart: 5
+      Fast: 2
+      Cheap: 2
+
+  anthropic/claude-opus-5:
+    type: chat_completion
+    provider: openrouter
+    vision: true
+    name: Claude Opus 5
+    description: Claude Opus 5 by Anthropic. $5 input / $25 output per 1M tokens. Routed via <b>OpenRouter</b> (requires openrouter_api_key).
+
+    price_per_1000_input_tokens: 0.005
+    price_per_1000_output_tokens: 0.025
+
+    scores:
+      Smart: 5
+      Fast: 2
+      Cheap: 2
+
+  anthropic/claude-opus-4.8:
+    type: chat_completion
+    provider: openrouter
+    vision: true
+    name: Claude Opus 4.8
+    description: Claude Opus 4.8 by Anthropic. $5 input / $25 output per 1M tokens. Routed via <b>OpenRouter</b> (requires openrouter_api_key).
+
+    price_per_1000_input_tokens: 0.005
+    price_per_1000_output_tokens: 0.025
+
+    scores:
+      Smart: 5
+      Fast: 2
+      Cheap: 2
+
+  anthropic/claude-opus-4.7:
+    type: chat_completion
+    provider: openrouter
+    vision: true
+    name: Claude Opus 4.7
+    description: Claude Opus 4.7 by Anthropic. $5 input / $25 output per 1M tokens. Routed via <b>OpenRouter</b> (requires openrouter_api_key).
+
+    price_per_1000_input_tokens: 0.005
+    price_per_1000_output_tokens: 0.025
+
+    scores:
+      Smart: 4
+      Fast: 2
+      Cheap: 2
+
+  anthropic/claude-opus-4.6:
+    type: chat_completion
+    provider: openrouter
+    vision: true
+    name: Claude Opus 4.6
+    description: Claude Opus 4.6 by Anthropic. $5 input / $25 output per 1M tokens. Routed via <b>OpenRouter</b> (requires openrouter_api_key).
+
+    price_per_1000_input_tokens: 0.005
+    price_per_1000_output_tokens: 0.025
+
+    scores:
+      Smart: 4
+      Fast: 2
+      Cheap: 2
+
+  anthropic/claude-opus-4.5:
+    type: chat_completion
+    provider: openrouter
+    vision: true
+    name: Claude Opus 4.5
+    description: Claude Opus 4.5 by Anthropic. $5 input / $25 output per 1M tokens. Routed via <b>OpenRouter</b> (requires openrouter_api_key).
+
+    price_per_1000_input_tokens: 0.005
+    price_per_1000_output_tokens: 0.025
+
+    scores:
+      Smart: 4
+      Fast: 2
+      Cheap: 2
+
+  anthropic/claude-sonnet-5.6:
+    type: chat_completion
+    provider: openrouter
+    vision: true
+    name: Claude Sonnet 5.6
+    description: Claude Sonnet 5.6 by Anthropic. $2 input / $10 output per 1M tokens. Routed via <b>OpenRouter</b> (requires openrouter_api_key).
+
+    price_per_1000_input_tokens: 0.002
+    price_per_1000_output_tokens: 0.01
+
+    scores:
+      Smart: 5
+      Fast: 4
+      Cheap: 3
+
+  anthropic/claude-sonnet-5.5:
+    type: chat_completion
+    provider: openrouter
+    vision: true
+    name: Claude Sonnet 5.5
+    description: Claude Sonnet 5.5 by Anthropic. $2 input / $10 output per 1M tokens. Routed via <b>OpenRouter</b> (requires openrouter_api_key).
+
+    price_per_1000_input_tokens: 0.002
+    price_per_1000_output_tokens: 0.01
+
+    scores:
+      Smart: 5
+      Fast: 4
+      Cheap: 3
+
+  anthropic/claude-sonnet-5:
+    type: chat_completion
+    provider: openrouter
+    vision: true
+    name: Claude Sonnet 5
+    description: Claude Sonnet 5 by Anthropic. $2 input / $10 output per 1M tokens. Routed via <b>OpenRouter</b> (requires openrouter_api_key).
+
+    price_per_1000_input_tokens: 0.002
+    price_per_1000_output_tokens: 0.01
+
+    scores:
+      Smart: 4
+      Fast: 4
+      Cheap: 3
+
+  anthropic/claude-sonnet-4.6:
+    type: chat_completion
+    provider: openrouter
+    vision: true
+    name: Claude Sonnet 4.6
+    description: Claude Sonnet 4.6 by Anthropic. $3 input / $15 output per 1M tokens. Routed via <b>OpenRouter</b> (requires openrouter_api_key).
+
+    price_per_1000_input_tokens: 0.003
+    price_per_1000_output_tokens: 0.015
+
+    scores:
+      Smart: 4
+      Fast: 4
+      Cheap: 3
+
+  anthropic/claude-sonnet-4.5:
+    type: chat_completion
+    provider: openrouter
+    vision: true
+    name: Claude Sonnet 4.5
+    description: Claude Sonnet 4.5 by Anthropic. $3 input / $15 output per 1M tokens. Routed via <b>OpenRouter</b> (requires openrouter_api_key).
+
+    price_per_1000_input_tokens: 0.003
+    price_per_1000_output_tokens: 0.015
+
+    scores:
+      Smart: 4
+      Fast: 4
+      Cheap: 3
+
+  anthropic/claude-haiku-5.5:
+    type: chat_completion
+    provider: openrouter
+    vision: true
+    name: Claude Haiku 5.5
+    description: Claude Haiku 5.5 by Anthropic. $0.1 input / $0.5 output per 1M tokens. Routed via <b>OpenRouter</b> (requires openrouter_api_key).
+
+    price_per_1000_input_tokens: 0.0001
+    price_per_1000_output_tokens: 0.0005
+
+    scores:
+      Smart: 4
+      Fast: 5
+      Cheap: 5
+
+  anthropic/claude-haiku-4.5:
+    type: chat_completion
+    provider: openrouter
+    vision: true
+    name: Claude Haiku 4.5
+    description: Claude Haiku 4.5 by Anthropic. $1 input / $5 output per 1M tokens. Routed via <b>OpenRouter</b> (requires openrouter_api_key).
+
+    price_per_1000_input_tokens: 0.001
+    price_per_1000_output_tokens: 0.005
+
+    scores:
+      Smart: 3
+      Fast: 5
+      Cheap: 4
+
+  openai/gpt-6.2-sol:
+    type: chat_completion
+    provider: openrouter
+    vision: true
+    name: GPT-6.2 Sol
+    description: GPT-6.2 Sol is a strong model for everyday work and coding. Routed via <b>OpenRouter</b> (requires openrouter_api_key).
+
+    price_per_1000_input_tokens: 0.002
+    price_per_1000_output_tokens: 0.01
+
+    scores:
+      Smart: 5
+      Fast: 4
+      Cheap: 3
+
+  gpt-4o:
+    type: chat_completion
+    vision: true
+    name: GPT-4o
+    description: GPT-4o is a special variant of GPT-4 designed for optimal performance and accuracy. Suitable for complex and detailed tasks.
+
+    price_per_1000_input_tokens: 0.0025
+    price_per_1000_output_tokens: 0.01
+
+    scores:
+      Smart: 5
+      Fast: 4
+      Cheap: 4
+
+  gpt-4o-mini:
+    type: chat_completion
+    vision: true
+    name: GPT-4o mini
+    description: GPT-4o mini is a <b>fast</b> and <b>affordable</b> small model. It's smarter and cheaper than GPT-3.5 Turbo and supports image understanding.
+
+    price_per_1000_input_tokens: 0.00015
+    price_per_1000_output_tokens: 0.0006
+
+    scores:
+      Smart: 4
+      Fast: 5
+      Cheap: 5
+
+  openai/gpt-5.5:
+    type: chat_completion
+    provider: openrouter
+    vision: true
+    name: GPT-5.5
+    description: GPT-5.5 is OpenAI's latest flagship model — the smartest option for complex reasoning and coding. Routed via <b>OpenRouter</b> (requires openrouter_api_key).
+
+    price_per_1000_input_tokens: 0.005
+    price_per_1000_output_tokens: 0.03
+
+    scores:
+      Smart: 5
+      Fast: 3
+      Cheap: 2
+
+  anthropic/claude-sonnet-latest:
+    type: chat_completion
+    provider: openrouter
+    vision: true
+    name: Claude Sonnet
+    description: Anthropic's balanced model — strong quality with good speed and price. Routed via <b>OpenRouter</b> (requires openrouter_api_key).
+
+    price_per_1000_input_tokens: 0.003
+    price_per_1000_output_tokens: 0.015
+
+    scores:
+      Smart: 5
+      Fast: 4
+      Cheap: 3
+
+  anthropic/claude-haiku-latest:
+    type: chat_completion
+    provider: openrouter
+    vision: true
+    name: Claude Haiku
+    description: Anthropic's fastest and most affordable model for everyday tasks. Routed via <b>OpenRouter</b> (requires openrouter_api_key).
+
+    price_per_1000_input_tokens: 0.001
+    price_per_1000_output_tokens: 0.005
+
+    scores:
+      Smart: 4
+      Fast: 5
+      Cheap: 4
+
+  gpt-image-2.6-flare:
+     type: image
+     price_per_1_image: 0.042  # ESTIMATE (old value). Real billing is per token: check your OpenAI usage
+
+  gpt-transcribe:
+    type: audio
+    price_per_1_min: 0.0045
